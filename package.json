@@ -1,6 +1,6 @@
 {
   "name": "motion-rules-spru",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Выдаёт CSS-переменные длительностей и easing-кривых плюс правила движения для hover, карточек, списков, модалок и счётчиков, с учётом prefers-reduced-motion.",
   "license": "MIT",
   "type": "module",
@@ -36,5 +36,6 @@
   "engines": {
     "node": ">=18"
   },
-  "dependencies": {}
+  "dependencies": {},
+  "mcpName": "io.github.Stason1985/motion-rules"
 }
