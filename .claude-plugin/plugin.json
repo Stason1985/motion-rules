@@ -1,0 +1,25 @@
+{
+  "name": "motion-rules",
+  "version": "0.1.0",
+  "description": "Выдаёт CSS-переменные длительностей и easing-кривых плюс правила движения для hover, карточек, списков, модалок и счётчиков, с учётом prefers-reduced-motion.",
+  "author": {
+    "name": "Stas Shakun",
+    "email": "szhmi@pm.me"
+  },
+  "homepage": "https://github.com/Stason1985/motion-rules",
+  "license": "MIT",
+  "keywords": [
+    "motion-rules",
+    "motion",
+    "animation",
+    "easing",
+    "css",
+    "tokens",
+    "анимация",
+    "микровзаимодействия",
+    "токены"
+  ],
+  "skills": [
+    "./skills/motion-rules"
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "name": "motion-rules-spru",
+  "version": "0.1.0",
+  "description": "Выдаёт CSS-переменные длительностей и easing-кривых плюс правила движения для hover, карточек, списков, модалок и счётчиков, с учётом prefers-reduced-motion.",
+  "license": "MIT",
+  "type": "module",
+  "keywords": [
+    "motion-rules",
+    "motion",
+    "animation",
+    "easing",
+    "css",
+    "tokens",
+    "анимация",
+    "микровзаимодействия",
+    "токены"
+  ],
+  "author": "Spru <szhmi@pm.me>",
+  "homepage": "https://spru-skills-mcp.spru.run/mcp/motion-rules/mcp",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Stason1985/motion-rules.git"
+  },
+  "files": [
+    "skills/",
+    "README.md",
+    "README.en.md",
+    "LICENSE",
+    "INSTALL.md",
+    "server.json",
+    "examples/"
+  ],
+  "bin": {
+    "motion-rules-spru": "skills/motion-rules/scripts/motion_rules.py"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {}
+}

@@ -1,0 +1,25 @@
+{
+  "version": "1.0.0",
+  "name": "motion-rules",
+  "description": "Выдаёт CSS-переменные длительностей и easing-кривых плюс правила движения для hover, карточек, списков, модалок и счётчиков, с учётом prefers-reduced-motion.",
+  "servers": [
+    {
+      "name": "io.github.Stason1985/motion-rules",
+      "description": "Выдаёт CSS-переменные длительностей и easing-кривых плюс правила движения для hover, карточек, списков, модалок и счётчиков, с учётом prefers-reduced-motion.",
+      "version": "0.1.0",
+      "packages": [
+        {
+          "registryType": "npm",
+          "identifier": "motion-rules-spru",
+          "version": "0.1.0"
+        }
+      ],
+      "remotes": [
+        {
+          "type": "streamable-http",
+          "url": "https://spru-skills-mcp.spru.run/mcp/motion-rules/mcp"
+        }
+      ]
+    }
+  ]
+}
