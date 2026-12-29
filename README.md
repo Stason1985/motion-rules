@@ -21,6 +21,12 @@ npx -y skills add Stason1985/motion-rules
 - MCP: `https://spru-skills-mcp.spru.run/mcp/motion-rules/mcp`
 - npm: `npx -y motion-rules-spru`
 
+## MCP-сервер
+
+- Endpoint: `POST https://spru-skills-mcp.spru.run/mcp/motion-rules/mcp` (Streamable HTTP)
+- Авторизация: ключ не требуется; лимит 60 запросов в минуту на IP
+- Инструменты: `motion_rules_run, motion_rules_demo, motion_rules_health`
+
 ## Требования
 
 Python 3.12, стандартная библиотека. Сеть не нужна.
